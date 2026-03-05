@@ -4,7 +4,7 @@ The OWASP ASVS Compliance Tracker is a modern, responsive Angular application de
 
 It provides an intuitive interface to assess application security posture across different verification levels and integrates with Generative AI to provide actionable remediation advice for missing controls.
 
-![App Screenshot](./screenshot.png) *(Note: add an actual screenshot later)*
+![App Screenshot](./screenshot.png) 
 
 ## Features
 

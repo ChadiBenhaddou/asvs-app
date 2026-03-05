@@ -1,0 +1,27 @@
+<div class="bg-white shadow rounded-lg p-6 flex items-center justify-between mb-6">
+    <div>
+        <h2 class="text-2xl font-bold text-gray-800">ASVS Compliance Score</h2>
+        <p class="text-gray-500">Track your application's security posture</p>
+    </div>
+
+    <div class="flex items-center gap-6">
+        <div class="text-right">
+            <div class="text-3xl font-black text-indigo-600">{{ score.percentage }}%</div>
+            <div class="text-sm text-gray-500">{{ score.implemented }} of {{ score.total }} controls</div>
+        </div>
+
+        <!-- Progress Circle representation -->
+        <div class="relative w-24 h-24">
+            <svg class="w-full h-full" viewBox="0 0 36 36">
+                <path class="text-gray-200" stroke-dasharray="100, 100" d="M18 2.0845
+            a 15.9155 15.9155 0 0 1 0 31.831
+            a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.8" />
+                <path class="text-indigo-600 transition-all duration-500 ease-out"
+                    [attr.stroke-dasharray]="score.percentage + ', 100'" d="M18 2.0845
+            a 15.9155 15.9155 0 0 1 0 31.831
+            a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.8"
+                    stroke-linecap="round" />
+            </svg>
+        </div>
+    </div>
+</div>

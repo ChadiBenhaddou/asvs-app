@@ -5,7 +5,7 @@ import { AsvsItem } from '../models/asvs.model';
   providedIn: 'root'
 })
 export class AiService {
-  private apiKey: string = 'AIzaSyAainzezODbAod3IuAti6BEBzsbpsoD-po';
+  private apiKey: string = 'KEY-TEST';
 
   constructor() { }
 
